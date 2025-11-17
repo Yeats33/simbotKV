@@ -1,0 +1,20 @@
+# wrangler.toml
+name = "sim-manager-bot"          # Worker 名称（任意）
+main = "worker.js"                # 入口文件
+compatibility_date = "2025-11-17" # 写当天日期即可
+
+[vars]
+TELEGRAM_TOKEN = "你的bot token"
+SECRET = "任意随机字符串"
+
+[[kv_namespaces]]
+binding = "SIMS_KV"
+id = "你的 SIMS_KV 命名空间 ID"
+
+[[kv_namespaces]]
+binding = "AUTH_KV"
+id = "你的 AUTH_KV 命名空间 ID"
+
+[[kv_namespaces]]
+binding = "CODES_KV"
+id = "你的 CODES_KV 命名空间 ID"
